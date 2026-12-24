@@ -13,7 +13,7 @@
  *   review?: number
  * }} The parsed book data object.
  */
-export default parseBookPane = (bookPane) => {
+const parseBookPane = (bookPane) => {
     if (bookPane === undefined) return;
   const data = {};
 
@@ -80,3 +80,5 @@ export default parseBookPane = (bookPane) => {
 
   return data;
 };
+
+export default parseBookPane;
